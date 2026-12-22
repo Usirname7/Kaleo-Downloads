@@ -1,12 +1,12 @@
 # Kaleo
 
-Kaleo is an Android phone app for cellular calls. It includes T9 contact search, recents, and customizable incoming-call controls. The app itself does not request Internet access.
+Kaleo is an Android phone app for cellular calls. It includes T9 contact search, recents, customizable incoming-call controls, and private on-device carrier caller ID in Recents. The app itself does not request Internet access.
 
 ## Download
 
-[**Download Kaleo 0.1.35 for Android (.apk)**](https://github.com/Usirname7/Kaleo-Downloads/releases/download/v0.1.35/Kaleo-0.1.35.apk)
+[**Download Kaleo 0.1.37 for Android (.apk)**](https://github.com/Usirname7/Kaleo-Downloads/releases/download/v0.1.37/Kaleo-0.1.37.apk)
 
-[Release notes](https://github.com/Usirname7/Kaleo-Downloads/releases/tag/v0.1.35) · [All releases](https://github.com/Usirname7/Kaleo-Downloads/releases)
+[Release notes](https://github.com/Usirname7/Kaleo-Downloads/releases/tag/v0.1.37) · [All releases](https://github.com/Usirname7/Kaleo-Downloads/releases)
 
 This is a signed prerelease. Kaleo requires Android 10 or later and a phone that supports cellular calls.
 
