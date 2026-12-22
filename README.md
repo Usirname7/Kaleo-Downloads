@@ -4,9 +4,9 @@ Kaleo is an Android phone app for cellular calls. It includes T9 contact search,
 
 ## Download
 
-[**Download Kaleo 0.1.32 for Android (.apk)**](https://github.com/Usirname7/Kaleo-Downloads/releases/download/v0.1.32/Kaleo-0.1.32.apk)
+[**Download Kaleo 0.1.33 for Android (.apk)**](https://github.com/Usirname7/Kaleo-Downloads/releases/download/v0.1.33/Kaleo-0.1.33.apk)
 
-[Release notes](https://github.com/Usirname7/Kaleo-Downloads/releases/tag/v0.1.32) · [All releases](https://github.com/Usirname7/Kaleo-Downloads/releases)
+[Release notes](https://github.com/Usirname7/Kaleo-Downloads/releases/tag/v0.1.33) · [All releases](https://github.com/Usirname7/Kaleo-Downloads/releases)
 
 This is a signed prerelease. Kaleo requires Android 10 or later and a phone that supports cellular calls.
 
