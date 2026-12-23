@@ -2,6 +2,10 @@
 
 Kaleo is an Android phone app for cellular calls. It includes T9 contact search, recents, customizable incoming-call controls, and private on-device carrier caller ID in Recents. The app itself does not request Internet access.
 
+## Why Kaleo?
+
+The name comes from biblical Greek **καλέω (kaleō)**, meaning **to call, summon, or invite**. In Matthew 4:21, Jesus calls James and John to follow him. The name connects the app’s purpose with that biblical meaning.
+
 ## Download
 
 [**Download Kaleo 0.1.37 for Android (.apk)**](https://github.com/Usirname7/Kaleo-Downloads/releases/download/v0.1.37/Kaleo-0.1.37.apk)
